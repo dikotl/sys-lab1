@@ -8,8 +8,8 @@ class Program
         var res2 = new SharedResource(2);
         var res3 = new SharedResource(3);
 
-        var thread1 = new Thread(Process(1, [res1, res2, res3]));
-        var thread2 = new Thread(Process(2, [res2, res3]));
+        var thread1 = new Thread(Process(1, [res1, res3]));
+        var thread2 = new Thread(Process(2, [res1, res3, res2]));
 
         Console.WriteLine("Starting simulation...\n");
 
